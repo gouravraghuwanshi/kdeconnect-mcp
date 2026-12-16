@@ -1,0 +1,37 @@
+{
+  "name": "kdeconnect-mcp",
+  "version": "0.1.0",
+  "description": "Control an Android phone through KDE Connect from the terminal or as an MCP server (SMS, contacts, notifications, clipboard, media).",
+  "main": "src/client.js",
+  "scripts": {
+    "start": "node bin/kdeconnect-mcp.js"
+  },
+  "keywords": [
+    "kdeconnect",
+    "mcp",
+    "model-context-protocol",
+    "sms",
+    "android",
+    "cli",
+    "agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "node-forge": "^1.4.5"
+  },
+  "bin": {
+    "kdc": "./bin/kdc.js",
+    "kdeconnect-mcp": "./bin/kdeconnect-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
