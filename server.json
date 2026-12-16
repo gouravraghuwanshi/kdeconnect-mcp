@@ -1,0 +1,33 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gouravraghuwanshi/kdeconnect",
+  "title": "KDE Connect",
+  "description": "Use an Android phone via KDE Connect: send/read SMS, contacts, notifications, clipboard, media.",
+  "repository": {
+    "url": "https://github.com/gouravraghuwanshi/kdeconnect-mcp",
+    "source": "github"
+  },
+  "version": "0.2.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "kdeconnect-mcp",
+      "version": "0.2.1",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "KDECONNECT_HOST",
+          "description": "Address of the phone running KDE Connect (default 127.0.0.1)",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "KDECONNECT_PORT",
+          "description": "KDE Connect port (default 1716)",
+          "isRequired": false,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

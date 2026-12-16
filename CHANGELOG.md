@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 - 2026-12-16
+
+- Listed in the official MCP Registry as `io.github.gouravraghuwanshi/kdeconnect`.
+
 ## 0.2.0 - 2026-12-16
 
 - Ships as a Pi package: `pi install npm:kdeconnect-mcp` installs a `kdeconnect`
