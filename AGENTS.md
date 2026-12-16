@@ -72,3 +72,17 @@ bins `kdc` and `kdeconnect-mcp` (MCP stdio server, hand-rolled JSON-RPC in
 `src/mcp-server.js`, 19 tools built on `src/actions.js`).
 Gotcha: the phone rate-limits connections from one IP to 1/second, so
 `client.connect()` retries and the MCP server keeps one shared link.
+
+## Distribution
+
+- npm: `kdeconnect-mcp` (publish with `npm publish --access public`; token in ~/.npmrc).
+- Pi package: `pi.skills = ["./skills"]` + `pi-package` keyword -> pi.dev/packages gallery.
+- MCP Registry: `io.github.gouravraghuwanshi/kdeconnect` via `server.json` + `mcp-publisher`.
+  The publisher binary is a static Go binary: Android refuses to exec it from app
+  storage, so run it through Alpine: `linux sh -c 'cd <repo> && mcp-publisher publish'`
+  (binary copied to /usr/local/bin inside Alpine; login is a GitHub device flow).
+  Bump `version` in package.json AND server.json (+ `mcpName` must match server name).
+- awesome lists: punkpeye PR #23325 (requires a Glama backlink in README);
+  appcypher's list is archived and wong2's accepts no PRs (mcpservers.org form).
+- gh quirk: `gh pr create --head owner:branch` only resolves when the fork is named
+  exactly like the base repo; rename forks when juggling several.
