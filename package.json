@@ -15,7 +15,7 @@
     "cli",
     "agent"
   ],
-  "author": "",
+  "author": "Gourav Raghuwanshi",
   "license": "MIT",
   "type": "commonjs",
   "dependencies": {
@@ -33,5 +33,13 @@
   ],
   "engines": {
     "node": ">=18"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gouravraghuwanshi/kdeconnect-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/gouravraghuwanshi/kdeconnect-mcp/issues"
+  },
+  "homepage": "https://github.com/gouravraghuwanshi/kdeconnect-mcp#readme"
 }
