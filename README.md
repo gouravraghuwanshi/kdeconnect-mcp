@@ -145,6 +145,17 @@ source):
 - The phone refuses a second connection from the same IP within 1 second, so
   connections are retried and reused.
 
+## Try it online
+
+Browse the tools, check the quality score and test the server with the
+[MCP Inspector](https://glama.ai/mcp/inspector) on its
+[Glama listing](https://glama.ai/mcp/servers/gouravraghuwanshi/kdeconnect-mcp):
+
+[![kdeconnect-mcp MCP server](https://glama.ai/mcp/servers/gouravraghuwanshi/kdeconnect-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gouravraghuwanshi/kdeconnect-mcp)
+
+Also listed in the official [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=kdeconnect)
+as `io.github.gouravraghuwanshi/kdeconnect`.
+
 ## License
 
 MIT
