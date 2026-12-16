@@ -1,6 +1,6 @@
 {
   "name": "kdeconnect-mcp",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Control an Android phone through KDE Connect from the terminal or as an MCP server (SMS, contacts, notifications, clipboard, media).",
   "main": "src/client.js",
   "scripts": {
@@ -13,7 +13,9 @@
     "sms",
     "android",
     "cli",
-    "agent"
+    "agent",
+    "pi-package",
+    "phone"
   ],
   "author": "Gourav Raghuwanshi",
   "license": "MIT",
@@ -28,8 +30,10 @@
   "files": [
     "bin",
     "src",
+    "skills",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "CHANGELOG.md"
   ],
   "engines": {
     "node": ">=18"
@@ -41,5 +45,10 @@
   "bugs": {
     "url": "https://github.com/gouravraghuwanshi/kdeconnect-mcp/issues"
   },
-  "homepage": "https://github.com/gouravraghuwanshi/kdeconnect-mcp#readme"
+  "homepage": "https://github.com/gouravraghuwanshi/kdeconnect-mcp#readme",
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
 }

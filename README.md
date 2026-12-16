@@ -90,6 +90,13 @@ Example client config (Claude Code / Claude Desktop style `mcpServers`):
 
 In Saturn: *Connectors → add an MCP server* with command `kdeconnect-mcp`.
 
+In [Pi](https://pi.dev):
+
+```bash
+pi mcp add kdeconnect -- npx -y kdeconnect-mcp   # MCP tools
+pi install npm:kdeconnect-mcp                    # + a `kdeconnect` skill for the CLI
+```
+
 ### Tools
 
 | tool | what it does |
